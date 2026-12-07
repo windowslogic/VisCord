@@ -323,9 +323,11 @@ Public Class Main
                 Me.Text = WebView21.CoreWebView2.DocumentTitle + " - VisCord"
                 If WebView21.CoreWebView2.DocumentTitle = "Discord" Then
                     AreaLabel.Text = ""
+                    SysTrayIcon.Text = "VisCord"
                     WebView21.Visible = True
                 Else
                     AreaLabel.Text = "- " + WebView21.CoreWebView2.DocumentTitle
+                    SysTrayIcon.Text = WebView21.CoreWebView2.DocumentTitle + " - VisCord"
                 End If
 
                 If WebView21.CoreWebView2.DocumentTitle.Contains("&") Then
@@ -465,14 +467,14 @@ Public Class Main
 
     Private Sub NotifTimer_Tick(sender As Object, e As EventArgs) Handles NotifTimer.Tick
         Try
-            If Me.WebView21.CoreWebView2.DocumentTitle.Contains("(1)") Then
+            If Me.WebView21.CoreWebView2.DocumentTitle.Contains("(" And ")") Then
                 Variables.UpdateBadge()
             End If
         Catch
         End Try
 
         If Me.Focused = True Then
-            If Not Me.WebView21.CoreWebView2.DocumentTitle.Contains("(1)") Then
+            If Not Me.WebView21.CoreWebView2.DocumentTitle.Contains("(" And ")") Then
                 ContentTimer.Start()
             End If
         End If
@@ -486,7 +488,7 @@ Public Class Main
                     ContentTimer.Start()
                 End If
 
-                If Not Me.WebView21.CoreWebView2.DocumentTitle.Contains("(1)") Then
+                If Not Me.WebView21.CoreWebView2.DocumentTitle.Contains("(" And ")") Then
                     Me.Text = WebView21.CoreWebView2.DocumentTitle + " - VisCord"
                     SysTrayIcon.Text = "VisCord"
                     Variables.UpdateIcon()
@@ -504,6 +506,8 @@ Public Class Main
     End Function
 
     Private Sub Ping()
+
+        'Ping user if there's unread messages and update title.
         For val As Integer = 0 To 0
             If WebView21.CoreWebView2.DocumentTitle.Contains("❀") Then
                 Exit For
@@ -512,6 +516,7 @@ Public Class Main
                 SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "You have unread messages.", ToolTipIcon.Info)
                 Me.Text = "New messages - VisCord"
                 SysTrayIcon.Text = "New messages - VisCord"
+                AreaLabel.Text = Me.Text
                 If My.Settings.NotifBadge = 1 Then
                     Variables.UpdateBadge()
                 End If
