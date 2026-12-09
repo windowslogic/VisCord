@@ -25,6 +25,7 @@ Partial Class Settings
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Settings))
         Me.GeneralButton = New System.Windows.Forms.Button()
         Me.GeneralPanel = New System.Windows.Forms.Panel()
+        Me.PictureBox15 = New System.Windows.Forms.PictureBox()
         Me.CMLabel = New System.Windows.Forms.Label()
         Me.CMCheckBox = New System.Windows.Forms.CheckBox()
         Me.PictureBox12 = New System.Windows.Forms.PictureBox()
@@ -106,8 +107,8 @@ Partial Class Settings
         Me.Label14 = New System.Windows.Forms.Label()
         Me.PictureBox7 = New System.Windows.Forms.PictureBox()
         Me.ColorDialog1 = New System.Windows.Forms.ColorDialog()
-        Me.PictureBox15 = New System.Windows.Forms.PictureBox()
         Me.GeneralPanel.SuspendLayout()
+        CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox12, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox10, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox3, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -127,7 +128,6 @@ Partial Class Settings
         Me.AdvancedPanel.SuspendLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'GeneralButton
@@ -172,6 +172,16 @@ Partial Class Settings
         Me.GeneralPanel.Name = "GeneralPanel"
         Me.GeneralPanel.Size = New System.Drawing.Size(676, 361)
         Me.GeneralPanel.TabIndex = 2
+        '
+        'PictureBox15
+        '
+        Me.PictureBox15.Image = Global.VisCord.My.Resources.Resources.GreyLine
+        Me.PictureBox15.Location = New System.Drawing.Point(42, 433)
+        Me.PictureBox15.Name = "PictureBox15"
+        Me.PictureBox15.Size = New System.Drawing.Size(590, 1)
+        Me.PictureBox15.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
+        Me.PictureBox15.TabIndex = 35
+        Me.PictureBox15.TabStop = False
         '
         'CMLabel
         '
@@ -1163,16 +1173,6 @@ Partial Class Settings
         Me.PictureBox7.TabIndex = 9
         Me.PictureBox7.TabStop = False
         '
-        'PictureBox15
-        '
-        Me.PictureBox15.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox15.Location = New System.Drawing.Point(42, 433)
-        Me.PictureBox15.Name = "PictureBox15"
-        Me.PictureBox15.Size = New System.Drawing.Size(590, 1)
-        Me.PictureBox15.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
-        Me.PictureBox15.TabIndex = 35
-        Me.PictureBox15.TabStop = False
-        '
         'Settings
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -1205,6 +1205,7 @@ Partial Class Settings
         Me.Text = "VisCord Settings"
         Me.GeneralPanel.ResumeLayout(False)
         Me.GeneralPanel.PerformLayout()
+        CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox12, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox10, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox3, System.ComponentModel.ISupportInitialize).EndInit()
@@ -1229,7 +1230,6 @@ Partial Class Settings
         Me.AdvancedPanel.PerformLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 

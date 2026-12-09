@@ -42,6 +42,7 @@ Partial Class Main
         Me.SettingsToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.AboutVisCordToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripSeparator2 = New System.Windows.Forms.ToolStripSeparator()
+        Me.ReloadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.LogOffToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.NotifTimer = New System.Windows.Forms.Timer(Me.components)
@@ -71,6 +72,7 @@ Partial Class Main
         Me.CopyToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.CopyLinkToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.PasteToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripSeparator3 = New System.Windows.Forms.ToolStripSeparator()
         Me.SysTrayMenu.SuspendLayout()
         Me.TitlePanel.SuspendLayout()
         CType(Me.VisCordPic, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -160,7 +162,7 @@ Partial Class Main
         Me.ReloadLink.LinkColor = System.Drawing.Color.White
         Me.ReloadLink.Location = New System.Drawing.Point(178, 287)
         Me.ReloadLink.Name = "ReloadLink"
-        Me.ReloadLink.Size = New System.Drawing.Size(104, 13)
+        Me.ReloadLink.Size = New System.Drawing.Size(105, 13)
         Me.ReloadLink.TabIndex = 31
         Me.ReloadLink.TabStop = True
         Me.ReloadLink.Text = "Try loading again..."
@@ -224,30 +226,30 @@ Partial Class Main
         '
         'SysTrayMenu
         '
-        Me.SysTrayMenu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.RestoreToolStripMenuItem, Me.ToolStripSeparator1, Me.SettingsToolStripMenuItem, Me.AboutVisCordToolStripMenuItem, Me.ToolStripSeparator2, Me.LogOffToolStripMenuItem, Me.ExitToolStripMenuItem})
+        Me.SysTrayMenu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.RestoreToolStripMenuItem, Me.ToolStripSeparator1, Me.SettingsToolStripMenuItem, Me.AboutVisCordToolStripMenuItem, Me.ToolStripSeparator2, Me.ReloadToolStripMenuItem, Me.LogOffToolStripMenuItem, Me.ToolStripSeparator3, Me.ExitToolStripMenuItem})
         Me.SysTrayMenu.Name = "SysTrayMenu"
         Me.SysTrayMenu.RenderMode = System.Windows.Forms.ToolStripRenderMode.System
-        Me.SysTrayMenu.Size = New System.Drawing.Size(170, 176)
+        Me.SysTrayMenu.Size = New System.Drawing.Size(190, 236)
         '
         'RestoreToolStripMenuItem
         '
-        Me.RestoreToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinRefresh
+        Me.RestoreToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinRestore
         Me.RestoreToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
         Me.RestoreToolStripMenuItem.Name = "RestoreToolStripMenuItem"
-        Me.RestoreToolStripMenuItem.Size = New System.Drawing.Size(169, 32)
+        Me.RestoreToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
         Me.RestoreToolStripMenuItem.Text = "Restore"
         '
         'ToolStripSeparator1
         '
         Me.ToolStripSeparator1.Name = "ToolStripSeparator1"
-        Me.ToolStripSeparator1.Size = New System.Drawing.Size(166, 6)
+        Me.ToolStripSeparator1.Size = New System.Drawing.Size(186, 6)
         '
         'SettingsToolStripMenuItem
         '
         Me.SettingsToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinAccount
         Me.SettingsToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
         Me.SettingsToolStripMenuItem.Name = "SettingsToolStripMenuItem"
-        Me.SettingsToolStripMenuItem.Size = New System.Drawing.Size(169, 32)
+        Me.SettingsToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
         Me.SettingsToolStripMenuItem.Text = "Settings..."
         '
         'AboutVisCordToolStripMenuItem
@@ -255,20 +257,28 @@ Partial Class Main
         Me.AboutVisCordToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinMore
         Me.AboutVisCordToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
         Me.AboutVisCordToolStripMenuItem.Name = "AboutVisCordToolStripMenuItem"
-        Me.AboutVisCordToolStripMenuItem.Size = New System.Drawing.Size(169, 32)
+        Me.AboutVisCordToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
         Me.AboutVisCordToolStripMenuItem.Text = "About VisCord..."
         '
         'ToolStripSeparator2
         '
         Me.ToolStripSeparator2.Name = "ToolStripSeparator2"
-        Me.ToolStripSeparator2.Size = New System.Drawing.Size(166, 6)
+        Me.ToolStripSeparator2.Size = New System.Drawing.Size(186, 6)
+        '
+        'ReloadToolStripMenuItem
+        '
+        Me.ReloadToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinRefresh
+        Me.ReloadToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
+        Me.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem"
+        Me.ReloadToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
+        Me.ReloadToolStripMenuItem.Text = "Reload"
         '
         'LogOffToolStripMenuItem
         '
         Me.LogOffToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinForward
         Me.LogOffToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
         Me.LogOffToolStripMenuItem.Name = "LogOffToolStripMenuItem"
-        Me.LogOffToolStripMenuItem.Size = New System.Drawing.Size(169, 32)
+        Me.LogOffToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
         Me.LogOffToolStripMenuItem.Text = "Log off"
         '
         'ExitToolStripMenuItem
@@ -276,7 +286,7 @@ Partial Class Main
         Me.ExitToolStripMenuItem.Image = Global.VisCord.My.Resources.Resources.WinClose
         Me.ExitToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(169, 32)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(189, 32)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'NotifTimer
@@ -548,6 +558,11 @@ Partial Class Main
         Me.PasteToolStripMenuItem.Size = New System.Drawing.Size(124, 22)
         Me.PasteToolStripMenuItem.Text = "Paste"
         '
+        'ToolStripSeparator3
+        '
+        Me.ToolStripSeparator3.Name = "ToolStripSeparator3"
+        Me.ToolStripSeparator3.Size = New System.Drawing.Size(186, 6)
+        '
         'Main
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -633,4 +648,6 @@ Partial Class Main
     Friend WithEvents CopyToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CopyLinkToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents PasteToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ReloadToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ToolStripSeparator3 As ToolStripSeparator
 End Class

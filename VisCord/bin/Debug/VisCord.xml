@@ -162,6 +162,11 @@ VisCord
   Looks up a localized resource of type System.Drawing.Bitmap.
 </summary>
 </member>
+<member name="P:VisCord.My.Resources.Resources.Warning">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
 <member name="P:VisCord.My.Resources.Resources.WarningGradient">
 <summary>
   Looks up a localized resource of type System.Drawing.Bitmap.
@@ -208,6 +213,11 @@ VisCord
 </summary>
 </member>
 <member name="P:VisCord.My.Resources.Resources.WinRefresh">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:VisCord.My.Resources.Resources.WinRestore">
 <summary>
   Looks up a localized resource of type System.Drawing.Bitmap.
 </summary>

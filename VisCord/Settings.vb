@@ -343,9 +343,12 @@ Public Class Settings
             Main.BackButton.Enabled = True
             Main.ForwardButton.Enabled = True
             Main.HelpButton.Enabled = True
+            Main.LogOffToolStripMenuItem.Enabled = True
+            Main.ReloadToolStripMenuItem.Enabled = True
             Main.ContentTimer.Start()
             Main.NotifTimer.Start()
             Main.FixTitle.Start()
+            Main.NoWVTimer.Start()
         Else
             My.Settings.EnableNetwork = 0
             Main.WebView21.Enabled = False
@@ -356,9 +359,12 @@ Public Class Settings
             Main.BackButton.Enabled = False
             Main.ForwardButton.Enabled = False
             Main.HelpButton.Enabled = False
+            Main.LogOffToolStripMenuItem.Enabled = False
+            Main.ReloadToolStripMenuItem.Enabled = False
             Main.ContentTimer.Stop()
             Main.NotifTimer.Stop()
             Main.FixTitle.Stop()
+            Main.NoWVTimer.Stop()
             If Main.CheckForInternetConnection() = True Then
                 Main.ReloadLink.Enabled = False
             End If

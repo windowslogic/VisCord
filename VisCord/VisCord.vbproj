@@ -208,6 +208,8 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Discord.ico" />
+    <None Include="Resources\Warning.ico" />
+    <None Include="Resources\WinRestore.png" />
     <None Include="Resources\FiMA.ico" />
     <None Include="Resources\WLP.ico" />
     <None Include="Resources\WLPFull.png" />

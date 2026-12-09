@@ -229,6 +229,23 @@ Public Class Main
         RCM_Test.Show(screenlocation)
     End Sub
 #End Region
+#Region "No WebView2"
+    Private Sub GetWVLink_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles GetWVLink.LinkClicked
+        Process.Start("https://developer.microsoft.com/en-us/microsoft-edge/webview2/consumer/")
+    End Sub
+
+    Private Sub NoWVTimer_Tick(sender As Object, e As EventArgs) Handles NoWVTimer.Tick
+        If Me.Text.Contains("Discord") Then
+            NoWVPanel.Visible = False
+        Else
+            NoWVPanel.Visible = True
+        End If
+    End Sub
+
+    Private Sub NoWVCloseButton_Click(sender As Object, e As EventArgs) Handles NoWVCloseButton.Click
+        NoWVPanel.Hide()
+    End Sub
+#End Region
 #Region "Title Bar"
     Private Sub BackButton_Click(sender As Object, e As EventArgs) Handles BackButton.Click
         WebView21.CoreWebView2.GoBack()
@@ -236,6 +253,10 @@ Public Class Main
 
     Private Sub ForwardButton_Click(sender As Object, e As EventArgs) Handles ForwardButton.Click
         WebView21.CoreWebView2.GoForward()
+    End Sub
+
+    Private Sub RecButton_Click(sender As Object, e As EventArgs) Handles RecButton.Click
+        Recommended.ShowDialog()
     End Sub
 
     Private Sub ToolboxButton_Click(sender As Object, e As EventArgs) Handles ToolboxButton.Click
@@ -281,6 +302,16 @@ Public Class Main
         End If
     End Sub
 
+    Private Sub SysTrayIcon_MouseDoubleClick(sender As Object, e As MouseEventArgs) Handles SysTrayIcon.MouseDoubleClick
+        Try
+            Me.Visible = True
+            Me.WindowState = FormWindowState.Normal
+            SysTrayIcon.Visible = True
+        Catch ex As Exception
+            MsgBox(ex.Message)
+        End Try
+    End Sub
+
     Private Sub RestoreToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles RestoreToolStripMenuItem.Click
         Try
             Me.Visible = True
@@ -294,6 +325,14 @@ Public Class Main
     Private Sub AboutVisCordToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles AboutVisCordToolStripMenuItem.Click
         About.labelVersion.Text = "VisCord " + My.Application.Info.Version.ToString()
         About.ShowDialog()
+    End Sub
+
+    Private Sub SettingsToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SettingsToolStripMenuItem.Click
+        Settings.ShowDialog()
+    End Sub
+
+    Private Sub ReloadToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ReloadToolStripMenuItem.Click
+        WebView21.Reload()
     End Sub
 
     Private Sub ExitToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ExitToolStripMenuItem.Click
@@ -550,9 +589,12 @@ Public Class Main
         BackButton.Enabled = False
         ForwardButton.Enabled = False
         HelpButton.Enabled = False
+        LogOffToolStripMenuItem.Enabled = False
+        ReloadToolStripMenuItem.Enabled = False
         ContentTimer.Stop()
         NotifTimer.Stop()
         FixTitle.Stop()
+        NoWVTimer.Stop()
     End Sub
 
     Public Shared Function ColourConvert(s As String) As Color
@@ -743,40 +785,6 @@ Public Class Main
         Else
             SaveAndQuit()
         End If
-    End Sub
-
-    Private Sub GetWVLink_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles GetWVLink.LinkClicked
-        Process.Start("https://developer.microsoft.com/en-us/microsoft-edge/webview2/consumer/")
-    End Sub
-
-    Private Sub Timer1_Tick(sender As Object, e As EventArgs) Handles NoWVTimer.Tick
-        If Me.Text.Contains("Discord") Then
-            NoWVPanel.Visible = False
-        Else
-            NoWVPanel.Visible = True
-        End If
-    End Sub
-
-    Private Sub PinsButton_Click(sender As Object, e As EventArgs) Handles RecButton.Click
-        Recommended.ShowDialog()
-    End Sub
-
-    Private Sub NoWVCloseButton_Click(sender As Object, e As EventArgs) Handles NoWVCloseButton.Click
-        NoWVPanel.Hide()
-    End Sub
-
-    Private Sub SysTrayIcon_MouseDoubleClick(sender As Object, e As MouseEventArgs) Handles SysTrayIcon.MouseDoubleClick
-        Try
-            Me.Visible = True
-            Me.WindowState = FormWindowState.Normal
-            SysTrayIcon.Visible = True
-        Catch ex As Exception
-            MsgBox(ex.Message)
-        End Try
-    End Sub
-
-    Private Sub SettingsToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SettingsToolStripMenuItem.Click
-        Settings.ShowDialog()
     End Sub
 #End Region
 End Class
