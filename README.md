@@ -5,11 +5,13 @@ A 64-bit Windows 7 version is available which uses CefSharp 109 instead of WebVi
 
 ## Features
 - Run at startup.
+- Minimise to system tray.
+- Minimise on close.
 - Notification badge.
 - Real-time notification for new communication.
 - Hardware acceleration toggle.
 - Open links in default browser toggle.
-- Offline mode.
+- Offline mode (where users can keep messages to send later).
 - Clear cache & data.
 - Load custom JavaScript at startup.
 - Native personalisation options.
