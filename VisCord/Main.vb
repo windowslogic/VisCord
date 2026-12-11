@@ -350,6 +350,24 @@ Public Class Main
         WebView21.CoreWebView2.Profile.ClearBrowsingDataAsync()
         WebView21.Reload()
     End Sub
+
+    Private Sub CheckForUpdatesToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles CheckForUpdatesToolStripMenuItem.Click
+        Try
+            Dim request As System.Net.HttpWebRequest = System.Net.HttpWebRequest.Create(Variables.vertext)
+            Dim response As System.Net.HttpWebResponse = request.GetResponse()
+            Dim sr As System.IO.StreamReader = New System.IO.StreamReader(response.GetResponseStream())
+            Dim newestversion As String = sr.ReadToEnd()
+            Dim currentversion As String = Application.ProductVersion
+            If newestversion.Contains(currentversion) Then
+                MsgBox("You're on the latest version.", MsgBoxStyle.Information, "Check For Updates")
+            Else
+                UpdaterPrompt.ShowDialog()
+            End If
+
+        Catch
+            MsgBox("No connection to update server.", MsgBoxStyle.Critical, "Error")
+        End Try
+    End Sub
 #End Region
 #Region "Timers"
     Private Sub ContentTimer_Tick(sender As Object, e As EventArgs) Handles ContentTimer.Tick

@@ -889,9 +889,9 @@ Partial Class Settings
         Me.CLabel.ForeColor = System.Drawing.Color.White
         Me.CLabel.Location = New System.Drawing.Point(52, 202)
         Me.CLabel.Name = "CLabel"
-        Me.CLabel.Size = New System.Drawing.Size(182, 17)
+        Me.CLabel.Size = New System.Drawing.Size(231, 17)
         Me.CLabel.TabIndex = 39
-        Me.CLabel.Text = "Navigation / title bar colour"
+        Me.CLabel.Text = "Custom navigation / title bar colour"
         '
         'Label9
         '
@@ -1228,11 +1228,11 @@ Partial Class Settings
         Me.Controls.Add(Me.AdvButton)
         Me.Controls.Add(Me.PersonaliseButton)
         Me.Controls.Add(Me.NavButton)
-        Me.Controls.Add(Me.GeneralPanel)
-        Me.Controls.Add(Me.AdvancedPanel)
         Me.Controls.Add(Me.PersonalisePanel)
         Me.Controls.Add(Me.NavigationPanel)
         Me.Controls.Add(Me.NotifPanel)
+        Me.Controls.Add(Me.GeneralPanel)
+        Me.Controls.Add(Me.AdvancedPanel)
         Me.DoubleBuffered = True
         Me.Font = New System.Drawing.Font("Segoe UI", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
