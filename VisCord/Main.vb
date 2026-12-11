@@ -143,6 +143,10 @@ Public Class Main
 
             Dim C = ColourConvert(TextBox1.Text)
             My.Settings.CustomColour = C
+
+            TextBox1.Text = File.ReadAllLines(Application.StartupPath & "\VisCord.ini").ElementAt(23).ToString()
+
+            My.Settings.StartMinimise = (Convert.ToInt32(TextBox1.Text))
         Catch
 
         End Try
@@ -690,6 +694,7 @@ Public Class Main
         objWriter.WriteLine(My.Settings.HideNav.ToString())
         objWriter.WriteLine(My.Settings.CloseMinimise.ToString())
         objWriter.WriteLine(My.Settings.CustomColour.ToString())
+        objWriter.WriteLine(My.Settings.StartMinimise.ToString())
 
         objWriter.Close()
 

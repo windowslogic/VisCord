@@ -281,6 +281,18 @@ Namespace My
                 Me("CustomColour") = value
             End Set
         End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("0")>  _
+        Public Property StartMinimise() As Integer
+            Get
+                Return CType(Me("StartMinimise"),Integer)
+            End Get
+            Set
+                Me("StartMinimise") = value
+            End Set
+        End Property
     End Class
 End Namespace
 

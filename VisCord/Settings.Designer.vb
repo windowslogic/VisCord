@@ -107,6 +107,9 @@ Partial Class Settings
         Me.Label14 = New System.Windows.Forms.Label()
         Me.PictureBox7 = New System.Windows.Forms.PictureBox()
         Me.ColorDialog1 = New System.Windows.Forms.ColorDialog()
+        Me.SMCheckBox = New System.Windows.Forms.CheckBox()
+        Me.SMDesc = New System.Windows.Forms.Label()
+        Me.PictureBox16 = New System.Windows.Forms.PictureBox()
         Me.GeneralPanel.SuspendLayout()
         CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox12, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -128,6 +131,7 @@ Partial Class Settings
         Me.AdvancedPanel.SuspendLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'GeneralButton
@@ -150,6 +154,9 @@ Partial Class Settings
         '
         Me.GeneralPanel.AutoScroll = True
         Me.GeneralPanel.BackColor = System.Drawing.Color.Black
+        Me.GeneralPanel.Controls.Add(Me.PictureBox16)
+        Me.GeneralPanel.Controls.Add(Me.SMDesc)
+        Me.GeneralPanel.Controls.Add(Me.SMCheckBox)
         Me.GeneralPanel.Controls.Add(Me.PictureBox15)
         Me.GeneralPanel.Controls.Add(Me.CMLabel)
         Me.GeneralPanel.Controls.Add(Me.CMCheckBox)
@@ -176,7 +183,7 @@ Partial Class Settings
         'PictureBox15
         '
         Me.PictureBox15.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox15.Location = New System.Drawing.Point(42, 433)
+        Me.PictureBox15.Location = New System.Drawing.Point(42, 556)
         Me.PictureBox15.Name = "PictureBox15"
         Me.PictureBox15.Size = New System.Drawing.Size(590, 1)
         Me.PictureBox15.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
@@ -188,7 +195,7 @@ Partial Class Settings
         Me.CMLabel.AutoSize = True
         Me.CMLabel.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.CMLabel.ForeColor = System.Drawing.Color.White
-        Me.CMLabel.Location = New System.Drawing.Point(52, 404)
+        Me.CMLabel.Location = New System.Drawing.Point(52, 315)
         Me.CMLabel.Name = "CMLabel"
         Me.CMLabel.Size = New System.Drawing.Size(403, 17)
         Me.CMLabel.TabIndex = 33
@@ -199,7 +206,7 @@ Partial Class Settings
         Me.CMCheckBox.AutoSize = True
         Me.CMCheckBox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.CMCheckBox.ForeColor = System.Drawing.Color.White
-        Me.CMCheckBox.Location = New System.Drawing.Point(55, 380)
+        Me.CMCheckBox.Location = New System.Drawing.Point(55, 291)
         Me.CMCheckBox.Name = "CMCheckBox"
         Me.CMCheckBox.Size = New System.Drawing.Size(139, 21)
         Me.CMCheckBox.TabIndex = 8
@@ -209,7 +216,7 @@ Partial Class Settings
         'PictureBox12
         '
         Me.PictureBox12.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox12.Location = New System.Drawing.Point(43, 357)
+        Me.PictureBox12.Location = New System.Drawing.Point(43, 448)
         Me.PictureBox12.Name = "PictureBox12"
         Me.PictureBox12.Size = New System.Drawing.Size(590, 1)
         Me.PictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
@@ -221,7 +228,7 @@ Partial Class Settings
         Me.Label16.AutoSize = True
         Me.Label16.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label16.ForeColor = System.Drawing.Color.White
-        Me.Label16.Location = New System.Drawing.Point(52, 275)
+        Me.Label16.Location = New System.Drawing.Point(52, 467)
         Me.Label16.Name = "Label16"
         Me.Label16.Size = New System.Drawing.Size(99, 17)
         Me.Label16.TabIndex = 30
@@ -230,7 +237,7 @@ Partial Class Settings
         'PictureBox10
         '
         Me.PictureBox10.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox10.Location = New System.Drawing.Point(43, 261)
+        Me.PictureBox10.Location = New System.Drawing.Point(43, 352)
         Me.PictureBox10.Name = "PictureBox10"
         Me.PictureBox10.Size = New System.Drawing.Size(590, 1)
         Me.PictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
@@ -241,7 +248,7 @@ Partial Class Settings
         '
         Me.OutboxView.Columns.AddRange(New System.Windows.Forms.ColumnHeader() {Me.Outbox})
         Me.OutboxView.HideSelection = False
-        Me.OutboxView.Location = New System.Drawing.Point(269, 272)
+        Me.OutboxView.Location = New System.Drawing.Point(269, 464)
         Me.OutboxView.Name = "OutboxView"
         Me.OutboxView.Size = New System.Drawing.Size(256, 72)
         Me.OutboxView.TabIndex = 4
@@ -260,7 +267,7 @@ Partial Class Settings
         Me.ClearOutboxLink.BackColor = System.Drawing.Color.Transparent
         Me.ClearOutboxLink.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.ClearOutboxLink.LinkColor = System.Drawing.Color.White
-        Me.ClearOutboxLink.Location = New System.Drawing.Point(531, 327)
+        Me.ClearOutboxLink.Location = New System.Drawing.Point(531, 519)
         Me.ClearOutboxLink.Name = "ClearOutboxLink"
         Me.ClearOutboxLink.Size = New System.Drawing.Size(85, 17)
         Me.ClearOutboxLink.TabIndex = 7
@@ -274,7 +281,7 @@ Partial Class Settings
         Me.DeleteMessageLink.BackColor = System.Drawing.Color.Transparent
         Me.DeleteMessageLink.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.DeleteMessageLink.LinkColor = System.Drawing.Color.White
-        Me.DeleteMessageLink.Location = New System.Drawing.Point(531, 300)
+        Me.DeleteMessageLink.Location = New System.Drawing.Point(531, 492)
         Me.DeleteMessageLink.Name = "DeleteMessageLink"
         Me.DeleteMessageLink.Size = New System.Drawing.Size(102, 17)
         Me.DeleteMessageLink.TabIndex = 6
@@ -288,7 +295,7 @@ Partial Class Settings
         Me.NewMessageLink.BackColor = System.Drawing.Color.Transparent
         Me.NewMessageLink.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.NewMessageLink.LinkColor = System.Drawing.Color.White
-        Me.NewMessageLink.Location = New System.Drawing.Point(531, 272)
+        Me.NewMessageLink.Location = New System.Drawing.Point(531, 464)
         Me.NewMessageLink.Name = "NewMessageLink"
         Me.NewMessageLink.Size = New System.Drawing.Size(100, 17)
         Me.NewMessageLink.TabIndex = 5
@@ -298,7 +305,7 @@ Partial Class Settings
         'PictureBox3
         '
         Me.PictureBox3.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox3.Location = New System.Drawing.Point(43, 180)
+        Me.PictureBox3.Location = New System.Drawing.Point(43, 266)
         Me.PictureBox3.Name = "PictureBox3"
         Me.PictureBox3.Size = New System.Drawing.Size(590, 1)
         Me.PictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
@@ -310,7 +317,7 @@ Partial Class Settings
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.Color.White
-        Me.Label3.Location = New System.Drawing.Point(52, 225)
+        Me.Label3.Location = New System.Drawing.Point(52, 227)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(281, 17)
         Me.Label3.TabIndex = 16
@@ -321,7 +328,7 @@ Partial Class Settings
         Me.SysTrayCheckbox.AutoSize = True
         Me.SysTrayCheckbox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.SysTrayCheckbox.ForeColor = System.Drawing.Color.White
-        Me.SysTrayCheckbox.Location = New System.Drawing.Point(55, 201)
+        Me.SysTrayCheckbox.Location = New System.Drawing.Point(55, 203)
         Me.SysTrayCheckbox.Name = "SysTrayCheckbox"
         Me.SysTrayCheckbox.Size = New System.Drawing.Size(176, 21)
         Me.SysTrayCheckbox.TabIndex = 3
@@ -333,7 +340,7 @@ Partial Class Settings
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.ForeColor = System.Drawing.Color.White
-        Me.Label2.Location = New System.Drawing.Point(52, 140)
+        Me.Label2.Location = New System.Drawing.Point(52, 406)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(389, 17)
         Me.Label2.TabIndex = 14
@@ -344,7 +351,7 @@ Partial Class Settings
         Me.TipCheckBox.AutoSize = True
         Me.TipCheckBox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TipCheckBox.ForeColor = System.Drawing.Color.White
-        Me.TipCheckBox.Location = New System.Drawing.Point(55, 116)
+        Me.TipCheckBox.Location = New System.Drawing.Point(55, 377)
         Me.TipCheckBox.Name = "TipCheckBox"
         Me.TipCheckBox.Size = New System.Drawing.Size(156, 21)
         Me.TipCheckBox.TabIndex = 2
@@ -1173,6 +1180,39 @@ Partial Class Settings
         Me.PictureBox7.TabIndex = 9
         Me.PictureBox7.TabStop = False
         '
+        'SMCheckBox
+        '
+        Me.SMCheckBox.AutoSize = True
+        Me.SMCheckBox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.SMCheckBox.ForeColor = System.Drawing.Color.White
+        Me.SMCheckBox.Location = New System.Drawing.Point(55, 116)
+        Me.SMCheckBox.Name = "SMCheckBox"
+        Me.SMCheckBox.Size = New System.Drawing.Size(217, 21)
+        Me.SMCheckBox.TabIndex = 36
+        Me.SMCheckBox.Text = "Start minimised to system tray"
+        Me.SMCheckBox.UseVisualStyleBackColor = True
+        '
+        'SMDesc
+        '
+        Me.SMDesc.AutoSize = True
+        Me.SMDesc.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.SMDesc.ForeColor = System.Drawing.Color.White
+        Me.SMDesc.Location = New System.Drawing.Point(52, 140)
+        Me.SMDesc.Name = "SMDesc"
+        Me.SMDesc.Size = New System.Drawing.Size(291, 17)
+        Me.SMDesc.TabIndex = 37
+        Me.SMDesc.Text = "When starting VisCord, hide it in the system tray."
+        '
+        'PictureBox16
+        '
+        Me.PictureBox16.Image = Global.VisCord.My.Resources.Resources.GreyLine
+        Me.PictureBox16.Location = New System.Drawing.Point(43, 182)
+        Me.PictureBox16.Name = "PictureBox16"
+        Me.PictureBox16.Size = New System.Drawing.Size(590, 1)
+        Me.PictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
+        Me.PictureBox16.TabIndex = 38
+        Me.PictureBox16.TabStop = False
+        '
         'Settings
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -1230,6 +1270,7 @@ Partial Class Settings
         Me.AdvancedPanel.PerformLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -1319,4 +1360,7 @@ Partial Class Settings
     Friend WithEvents DarkButton As RadioButton
     Friend WithEvents CCPanel As Panel
     Friend WithEvents PictureBox15 As PictureBox
+    Friend WithEvents PictureBox16 As PictureBox
+    Friend WithEvents SMDesc As Label
+    Friend WithEvents SMCheckBox As CheckBox
 End Class

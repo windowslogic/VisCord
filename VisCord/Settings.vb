@@ -1,5 +1,6 @@
 ﻿Imports System.IO
 Public Class Settings
+#Region "Load Settings"
     Private Sub Settings_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         GeneralPanel.Show()
         GeneralPanel.BringToFront()
@@ -18,6 +19,13 @@ Public Class Settings
             StartupCheckbox.Checked = False
         Else
             StartupCheckbox.Checked = True
+        End If
+
+        'Load start minimised settings.
+        If My.Settings.StartMinimise = 0 Then
+            SMCheckBox.Checked = False
+        Else
+            SMCheckBox.Checked = True
         End If
 
         'Load close button settings.
@@ -153,6 +161,7 @@ Public Class Settings
                 BlackButton.Checked = False
         End Select
     End Sub
+#End Region
 #Region "Buttons"
     Private Sub GeneralButton_Click(sender As Object, e As EventArgs) Handles GeneralButton.Click
         GeneralPanel.Show()
@@ -307,6 +316,14 @@ Public Class Settings
 
     Private Sub ClearOutboxLink_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles ClearOutboxLink.LinkClicked
         OutboxView.Items.Clear()
+    End Sub
+
+    Private Sub SMCheckBox_CheckedChanged(sender As Object, e As EventArgs) Handles SMCheckBox.CheckedChanged
+        If SMCheckBox.Checked = True Then
+            My.Settings.StartMinimise = 1
+        Else
+            My.Settings.StartMinimise = 0
+        End If
     End Sub
 #End Region
 #Region "Notification"
@@ -560,6 +577,7 @@ Public Class Settings
         objWriter.WriteLine(My.Settings.HideNav.ToString())
         objWriter.WriteLine(My.Settings.CloseMinimise.ToString())
         objWriter.WriteLine(My.Settings.CustomColour.ToString())
+        objWriter.WriteLine(My.Settings.StartMinimise.ToString())
 
         objWriter.Close()
     End Sub
@@ -644,5 +662,7 @@ Public Class Settings
         Main.AreaLabel.ForeColor = Color.White
         My.Settings.Save()
     End Sub
+
+
 #End Region
 End Class
