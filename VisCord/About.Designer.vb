@@ -111,7 +111,7 @@ Partial Class About
         Me.MinimizeBox = False
         Me.Name = "About"
         Me.ShowInTaskbar = False
-        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "About VisCord"
         CType(Me.AppPic, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)

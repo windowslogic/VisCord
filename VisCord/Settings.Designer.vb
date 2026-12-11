@@ -1241,7 +1241,7 @@ Partial Class Settings
         Me.MinimizeBox = False
         Me.Name = "Settings"
         Me.ShowInTaskbar = False
-        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "VisCord Settings"
         Me.GeneralPanel.ResumeLayout(False)
         Me.GeneralPanel.PerformLayout()
