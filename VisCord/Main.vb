@@ -25,46 +25,7 @@ Public Class Main
         End If
 
         'Load random tip.
-        If My.Settings.AleTips = 1 Then
-            TipPic.Visible = True
-            TipLabel.Visible = True
-            If My.Settings.NSFWFeatures = 1 Then
-                Dim lewdrand As New Random
-                Select Case lewdrand.Next(1, 6)
-                    Case 1
-                        TipLabel.Text = "A single human male produces enough sperm in two weeks to impregnate every fertile woman on the planet."
-                    Case 2
-                        TipLabel.Text = "A single sperm contains 37.5 MB of DNA information. One ejaculation represents a data transfer of 15,875 GB."
-                    Case 3
-                        TipLabel.Text = "The clitoris is the only organ in the body solely dedicated to pleasure."
-                    Case 4
-                        TipLabel.Text = "84 percent of women have sex to get their guy to do more around the house."
-                    Case 5
-                        TipLabel.Text = "Cumming is better for your brain than a game of Sudoku."
-                    Case Else
-                        TipLabel.Text = "1 of 4 acts of vaginal intercourse are condom protected."
-                End Select
-            Else
-                Dim rand As New Random
-                Select Case rand.Next(1, 6)
-                    Case 1
-                        TipLabel.Text = "Tip: If VisCord isn't running as fast as it used to, you can clear cache via the VisCord Settings."
-                    Case 2
-                        TipLabel.Text = "Tip: You can set custom JavaScript to run at startup via the VisCord Toolbox."
-                    Case 3
-                        TipLabel.Text = "Tip: You can access your Discord user settings via the system tray menu."
-                    Case 4
-                        TipLabel.Text = "Tip: Choose from a selection of app icons to use in the VisCord Settings."
-                    Case 5
-                        TipLabel.Text = "Tip: You can send important messages to the outbox when offline."
-                    Case Else
-
-                End Select
-            End If
-        Else
-            TipPic.Visible = False
-            TipLabel.Visible = False
-        End If
+        Variables.RandTip()
 
         'Check Windows version.
         If My.Computer.Info.OSVersion.Contains("6.1") Then
@@ -181,6 +142,7 @@ Public Class Main
                 ReloadLink.Enabled = True
             End If
         Else
+            Me.Text = "Offline Mode (Forced) - VisCord"
             Offline()
             ReloadLink.Enabled = False
         End If
@@ -653,7 +615,11 @@ Public Class Main
     Private Sub Offline()
         WebView21.Visible = False
         OfflinePanel.Visible = True
-        Me.Text = "Offline Mode - VisCord"
+        If My.Settings.EnableNetwork = 1 Then
+            Me.Text = "Offline Mode - VisCord"
+        Else
+            Me.Text = "Offline Mode (Forced) - VisCord"
+        End If
         AreaLabel.Text = ""
         BackButton.Enabled = False
         ForwardButton.Enabled = False

@@ -69,6 +69,49 @@
                 Settings.VeloNSFWButton.Checked = True
         End Select
     End Sub
+
+    Public Shared Sub RandTip()
+        If My.Settings.AleTips = 1 Then
+            Main.TipPic.Visible = True
+            Main.TipLabel.Visible = True
+            If My.Settings.NSFWFeatures = 1 Then
+                Dim lewdrand As New Random
+                Select Case lewdrand.Next(1, 6)
+                    Case 1
+                        Main.TipLabel.Text = "A single human male produces enough sperm in two weeks to impregnate every fertile woman on the planet."
+                    Case 2
+                        Main.TipLabel.Text = "A single sperm contains 37.5 MB of DNA information. One ejaculation represents a data transfer of 15,875 GB."
+                    Case 3
+                        Main.TipLabel.Text = "The clitoris is the only organ in the body solely dedicated to pleasure."
+                    Case 4
+                        Main.TipLabel.Text = "84 percent of women have sex to get their guy to do more around the house."
+                    Case 5
+                        Main.TipLabel.Text = "Cumming is better for your brain than a game of Sudoku."
+                    Case Else
+                        Main.TipLabel.Text = "1 of 4 acts of vaginal intercourse are condom protected."
+                End Select
+            Else
+                Dim rand As New Random
+                Select Case rand.Next(1, 6)
+                    Case 1
+                        Main.TipLabel.Text = "Tip: If VisCord isn't running as fast as it used to, you can clear cache via the VisCord Settings."
+                    Case 2
+                        Main.TipLabel.Text = "Tip: You can set custom JavaScript to run at startup via the VisCord Toolbox."
+                    Case 3
+                        Main.TipLabel.Text = "Tip: You can access the VisCord Settings via the system tray menu."
+                    Case 4
+                        Main.TipLabel.Text = "Tip: Choose from a selection of app icons to use in the VisCord Settings."
+                    Case 5
+                        Main.TipLabel.Text = "Tip: You can send important messages to the outbox when offline."
+                    Case Else
+                        Main.TipLabel.Text = "Tip: You can reload the Discord interface from the system tray menu."
+                End Select
+            End If
+        Else
+            Main.TipPic.Visible = False
+            Main.TipLabel.Visible = False
+        End If
+    End Sub
 #Region "Updater"
     Public Shared Sub Update_Settings()
         If My.Settings.Updates = 1 Then

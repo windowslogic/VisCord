@@ -374,6 +374,7 @@ Public Class Settings
             Main.FixTitle.Start()
             Main.NoWVTimer.Start()
         Else
+            Variables.RandTip()
             My.Settings.EnableNetwork = 0
             Main.WebView21.Enabled = False
             Main.WebView21.Visible = False

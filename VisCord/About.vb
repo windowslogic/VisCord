@@ -4,7 +4,6 @@
     End Sub
 
     Private Sub About_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
         'Load patch notes.
         Try
             Dim sr As System.IO.StreamReader = New System.IO.StreamReader("updatelog.vln")
