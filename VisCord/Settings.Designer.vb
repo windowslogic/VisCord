@@ -25,6 +25,9 @@ Partial Class Settings
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Settings))
         Me.GeneralButton = New System.Windows.Forms.Button()
         Me.GeneralPanel = New System.Windows.Forms.Panel()
+        Me.PictureBox16 = New System.Windows.Forms.PictureBox()
+        Me.SMDesc = New System.Windows.Forms.Label()
+        Me.SMCheckBox = New System.Windows.Forms.CheckBox()
         Me.PictureBox15 = New System.Windows.Forms.PictureBox()
         Me.CMLabel = New System.Windows.Forms.Label()
         Me.CMCheckBox = New System.Windows.Forms.CheckBox()
@@ -107,10 +110,8 @@ Partial Class Settings
         Me.Label14 = New System.Windows.Forms.Label()
         Me.PictureBox7 = New System.Windows.Forms.PictureBox()
         Me.ColorDialog1 = New System.Windows.Forms.ColorDialog()
-        Me.SMCheckBox = New System.Windows.Forms.CheckBox()
-        Me.SMDesc = New System.Windows.Forms.Label()
-        Me.PictureBox16 = New System.Windows.Forms.PictureBox()
         Me.GeneralPanel.SuspendLayout()
+        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox12, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox10, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -131,7 +132,6 @@ Partial Class Settings
         Me.AdvancedPanel.SuspendLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'GeneralButton
@@ -179,6 +179,39 @@ Partial Class Settings
         Me.GeneralPanel.Name = "GeneralPanel"
         Me.GeneralPanel.Size = New System.Drawing.Size(676, 361)
         Me.GeneralPanel.TabIndex = 2
+        '
+        'PictureBox16
+        '
+        Me.PictureBox16.Image = Global.VisCord.My.Resources.Resources.GreyLine
+        Me.PictureBox16.Location = New System.Drawing.Point(43, 182)
+        Me.PictureBox16.Name = "PictureBox16"
+        Me.PictureBox16.Size = New System.Drawing.Size(590, 1)
+        Me.PictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
+        Me.PictureBox16.TabIndex = 38
+        Me.PictureBox16.TabStop = False
+        '
+        'SMDesc
+        '
+        Me.SMDesc.AutoSize = True
+        Me.SMDesc.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.SMDesc.ForeColor = System.Drawing.Color.White
+        Me.SMDesc.Location = New System.Drawing.Point(52, 140)
+        Me.SMDesc.Name = "SMDesc"
+        Me.SMDesc.Size = New System.Drawing.Size(291, 17)
+        Me.SMDesc.TabIndex = 37
+        Me.SMDesc.Text = "When starting VisCord, hide it in the system tray."
+        '
+        'SMCheckBox
+        '
+        Me.SMCheckBox.AutoSize = True
+        Me.SMCheckBox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.SMCheckBox.ForeColor = System.Drawing.Color.White
+        Me.SMCheckBox.Location = New System.Drawing.Point(55, 116)
+        Me.SMCheckBox.Name = "SMCheckBox"
+        Me.SMCheckBox.Size = New System.Drawing.Size(217, 21)
+        Me.SMCheckBox.TabIndex = 36
+        Me.SMCheckBox.Text = "Start minimised to system tray"
+        Me.SMCheckBox.UseVisualStyleBackColor = True
         '
         'PictureBox15
         '
@@ -1180,39 +1213,6 @@ Partial Class Settings
         Me.PictureBox7.TabIndex = 9
         Me.PictureBox7.TabStop = False
         '
-        'SMCheckBox
-        '
-        Me.SMCheckBox.AutoSize = True
-        Me.SMCheckBox.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.SMCheckBox.ForeColor = System.Drawing.Color.White
-        Me.SMCheckBox.Location = New System.Drawing.Point(55, 116)
-        Me.SMCheckBox.Name = "SMCheckBox"
-        Me.SMCheckBox.Size = New System.Drawing.Size(217, 21)
-        Me.SMCheckBox.TabIndex = 36
-        Me.SMCheckBox.Text = "Start minimised to system tray"
-        Me.SMCheckBox.UseVisualStyleBackColor = True
-        '
-        'SMDesc
-        '
-        Me.SMDesc.AutoSize = True
-        Me.SMDesc.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.SMDesc.ForeColor = System.Drawing.Color.White
-        Me.SMDesc.Location = New System.Drawing.Point(52, 140)
-        Me.SMDesc.Name = "SMDesc"
-        Me.SMDesc.Size = New System.Drawing.Size(291, 17)
-        Me.SMDesc.TabIndex = 37
-        Me.SMDesc.Text = "When starting VisCord, hide it in the system tray."
-        '
-        'PictureBox16
-        '
-        Me.PictureBox16.Image = Global.VisCord.My.Resources.Resources.GreyLine
-        Me.PictureBox16.Location = New System.Drawing.Point(43, 182)
-        Me.PictureBox16.Name = "PictureBox16"
-        Me.PictureBox16.Size = New System.Drawing.Size(590, 1)
-        Me.PictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
-        Me.PictureBox16.TabIndex = 38
-        Me.PictureBox16.TabStop = False
-        '
         'Settings
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -1228,11 +1228,11 @@ Partial Class Settings
         Me.Controls.Add(Me.AdvButton)
         Me.Controls.Add(Me.PersonaliseButton)
         Me.Controls.Add(Me.NavButton)
+        Me.Controls.Add(Me.AdvancedPanel)
         Me.Controls.Add(Me.PersonalisePanel)
         Me.Controls.Add(Me.NavigationPanel)
         Me.Controls.Add(Me.NotifPanel)
         Me.Controls.Add(Me.GeneralPanel)
-        Me.Controls.Add(Me.AdvancedPanel)
         Me.DoubleBuffered = True
         Me.Font = New System.Drawing.Font("Segoe UI", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
@@ -1245,6 +1245,7 @@ Partial Class Settings
         Me.Text = "VisCord Settings"
         Me.GeneralPanel.ResumeLayout(False)
         Me.GeneralPanel.PerformLayout()
+        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox15, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox12, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox10, System.ComponentModel.ISupportInitialize).EndInit()
@@ -1270,7 +1271,6 @@ Partial Class Settings
         Me.AdvancedPanel.PerformLayout()
         CType(Me.PictureBox8, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureBox7, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.PictureBox16, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
