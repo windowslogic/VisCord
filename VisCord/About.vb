@@ -14,4 +14,12 @@
             TextBox1.Text = "Unable to get latest patch notes."
         End Try
     End Sub
+
+    Private Sub AppPic_DoubleClick(sender As Object, e As EventArgs) Handles AppPic.DoubleClick
+        Process.Start("https://youtu.be/xPfMb50dsOk")
+    End Sub
+
+    Private Sub BannerIco_DoubleClick(sender As Object, e As EventArgs) Handles BannerIco.DoubleClick
+        Process.Start("https://youtu.be/xPfMb50dsOk")
+    End Sub
 End Class

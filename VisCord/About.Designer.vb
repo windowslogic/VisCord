@@ -104,11 +104,11 @@ Partial Class About
         '
         'BannerIco
         '
-        Me.BannerIco.Image = Global.VisCord.My.Resources.Resources.Discord
+        Me.BannerIco.Image = Global.VisCord.My.Resources.Resources.Discord_Big
         Me.BannerIco.Location = New System.Drawing.Point(12, 10)
         Me.BannerIco.Name = "BannerIco"
         Me.BannerIco.Size = New System.Drawing.Size(32, 32)
-        Me.BannerIco.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize
+        Me.BannerIco.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
         Me.BannerIco.TabIndex = 8
         Me.BannerIco.TabStop = False
         '
