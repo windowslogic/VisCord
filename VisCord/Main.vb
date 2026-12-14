@@ -298,12 +298,17 @@ Public Class Main
             If WindowState = FormWindowState.Minimized Then
                 Me.Visible = False
                 SysTrayIcon.Visible = True
-                SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "VisCord is now running in the background.", ToolTipIcon.Info)
+                SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "VisCord is now running in the background." + vbNewLine + vbNewLine + "Click to restore VisCord.", ToolTipIcon.Info)
                 GC.Collect()
             End If
         ElseIf My.Settings.SysTray = 0 Then
             GC.Collect()
         End If
+    End Sub
+
+    Private Sub SysTrayIcon_BalloonTipClicked(sender As Object, e As EventArgs) Handles SysTrayIcon.BalloonTipClicked
+        Me.Show()
+        Me.WindowState = FormWindowState.Normal
     End Sub
 
     Private Sub SysTrayIcon_MouseDoubleClick(sender As Object, e As MouseEventArgs) Handles SysTrayIcon.MouseDoubleClick
