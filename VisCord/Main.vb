@@ -298,7 +298,8 @@ Public Class Main
             If WindowState = FormWindowState.Minimized Then
                 Me.Visible = False
                 SysTrayIcon.Visible = True
-                SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "VisCord is now running in the background." + vbNewLine + vbNewLine + "Click to restore VisCord.", ToolTipIcon.Info)
+                SysTrayIcon.BalloonTipTitle = "Notification"
+                SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "VisCord is now running in the background.", ToolTipIcon.Info)
                 GC.Collect()
             End If
         ElseIf My.Settings.SysTray = 0 Then
@@ -307,8 +308,14 @@ Public Class Main
     End Sub
 
     Private Sub SysTrayIcon_BalloonTipClicked(sender As Object, e As EventArgs) Handles SysTrayIcon.BalloonTipClicked
-        Me.Show()
-        Me.WindowState = FormWindowState.Normal
+        If SysTrayIcon.BalloonTipTitle.Contains("Notification") Then
+
+        End If
+
+        If SysTrayIcon.BalloonTipTitle.Contains("Communication") Then
+            Me.Show()
+            Me.WindowState = FormWindowState.Normal
+        End If
     End Sub
 
     Private Sub SysTrayIcon_MouseDoubleClick(sender As Object, e As MouseEventArgs) Handles SysTrayIcon.MouseDoubleClick
@@ -579,7 +586,8 @@ Public Class Main
                 Exit For
             ElseIf WebView21.CoreWebView2.DocumentTitle.Contains("(1)") Then
                 Me.Text = WebView21.CoreWebView2.DocumentTitle + " - VisCord"
-                SysTrayIcon.ShowBalloonTip(1, "VisCord - Notification", "You have unread messages.", ToolTipIcon.Info)
+                SysTrayIcon.BalloonTipTitle = "Communication"
+                SysTrayIcon.ShowBalloonTip(1, "VisCord - New Communication", "You have unread messages.", ToolTipIcon.Info)
                 Me.Text = "New messages - VisCord"
                 SysTrayIcon.Text = "New messages - VisCord"
                 AreaLabel.Text = Me.Text
