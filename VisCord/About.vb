@@ -3,7 +3,15 @@
         Process.Start("https://github.com/windowslogic/VisCord")
     End Sub
 
-    Private Sub buttonOK_Click(sender As Object, e As EventArgs) Handles buttonOK.Click
-        Me.Close()
+    Private Sub About_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+        'Load patch notes.
+        Try
+            Dim sr As System.IO.StreamReader = New System.IO.StreamReader("updatelog.vln")
+            Dim newestpn As String = sr.ReadToEnd()
+            TextBox1.Text = newestpn
+        Catch
+            TextBox1.Text = "Unable to get latest patch notes."
+        End Try
     End Sub
 End Class

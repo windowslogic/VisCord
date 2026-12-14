@@ -234,6 +234,8 @@ Public Class Settings
     End Sub
 
     Private Sub AboutLink_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles AboutLink.LinkClicked
+
+        About.VerInfo.Text = "VisCord " + My.Application.Info.Version.ToString()
         About.labelVersion.Text = "VisCord " + My.Application.Info.Version.ToString()
         Select Case My.Settings.Icon
             Case 0

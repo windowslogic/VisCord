@@ -1,0 +1,134 @@
+﻿~Version 1.7.0.0~
+1. 
+
+~Version 1.6.2.0~
+1. Fixed a bug where the notification badge would disappear when there was more than 1 unread message.
+2. VisCord now shows which area/chat you're on in the system tray tooltip.
+3. Fixed a bug where the No WebView panel would appear when enabling offline mode.
+4. Added 'Reload' option to system tray menu which reloads the Discord interface if anything is broken.
+5. 'Log Off' and 'Reload' in the system tray menu now get disabled when in offline mode.
+6. Added warning to 'Custom JavaScript' window.
+
+~Version 1.6.1.5~
+1. Fixed a bug which caused the native title bar to never overlap the web-based title bar causing double title bars.
+
+~Version 1.6.1.4~
+1. Fixed a bug where notifications would spam.
+2. Fixed visual issues on settings and main window.
+3. Fixed a bug where the Discord interface would try to load while accessing the settings dialogue, even when there's no Internet connection.
+4. When forcing offline mode via the settings dialogue, the window title will now show "(Forced)".
+5. Updated WebView2 from 1.0.4314.35 > 1.0.4370.26.
+
+~Version 1.6.1.3~
+1. Fixed a bug where exiting via the system tray would sometimes not function correctly.
+2. Removed unused code.
+
+~Version 1.6.1.2~
+1. Fixes a bug where selecting a custom colour did not work first time.
+
+~Version 1.6.1.1~
+1. Fix "Ash" colour scheme to fit correctly with Discord interface.
+2. Fix offline mode to actually disable WebView2.
+3. Fix settings not saving when exiting via system tray.
+4. Fix title text colour for default colours.
+5. Fixed no WebView2 detection.
+6. Under the hood improvements while loading.
+
+~Version 1.6.1.0~ (The Big Meaty Vagina Update Part 1/2)
+1. Updated WebView2 from 1.0.4078.44 > 1.0.4314.35.
+2. Added ability to change native navigation / title bar colour.
+
+~Version 1.6.0.1~
+1. Updated WebView2 from 1.0.3967.48 > 1.0.4078.44.
+2. Fixed links to current recommended servers.
+
+~Version 1.6.0.0~
+1. Fixed a bug where Minimise on Close would not retain its setting.
+2. Added recommended server window with two servers and ability to request to add more.
+3. Removed native pins as Discord now has a pin feature.
+4. Fixed a bug where servers with "&" in their title would be missing on the native title bar.
+
+~Version 1.5.0.0~
+1. Updated WebView2.
+2. Added new settings window.
+3. Added ability to hide the native nav / title bar.
+4. Removed old settings panel
+5. Added option to change close button to minimise VisCord.
+6. Fixed a bug where Windows 10/11 systems would not close VisCord when logging out.
+7. Reverted system tray icon to double-click to restore VisCord.
+8. Removed "User Settings" from system tray menu due to new settings model no longer reacting to JavaScript injection.
+9. Added "VisCord Settings" to system tray menu.
+
+~Version 1.4.1.0~
+1. VisCord Settings is now its own window.
+2. Added close button to No WebView panel.
+
+~Version 1.4.0.1~
+1. Improved NSFW filter.
+2. Changed how notifications are detected.
+3. Fixed notification spam from InfernoFest server.
+
+~Version 1.4.0.0~
+1. Added ability to export pin lists.
+2. Added automatic updater.
+3. Fixed a bug which stopped the outbox from saving to disk.
+
+~Version 1.3.3.1~
+1. Pin list can now be minimised.
+2. Fixed a bug where pin lists could not be renamed.
+
+~Version 1.3.3.0~
+1. Added ability to pin users and groups lists so they're easily accessible.
+2. Buttons now follow the design of VisCord.
+3. VisCord now saves user data in an external file (VisCord.ini) so it can be easily exported and used on other computers.
+
+~Version 1.3.2.1~
+1. Fixed a bug where WebView2 would occasionally be invisible.
+2. Fixed a bug where URLs appeared at the bottom of VisCord.
+3. Fixed a bug where the VisCord Settings would overlap Discord Profile settings.
+4. Fixed a bug where VisCord would on occasion, spam the user with notifications.
+5. Notifications now work while minimised.
+
+~Version 1.3.2.0~
+1. Fixed a bug where users could not delete outboxed messages (again).
+2. Fixed a bug the Alethila tip picture could slide up and show some unwanted pony lewdity.
+3. Fixed a bug in which if the WebView2 control took too long to initialise, VisCord would incorrectly report that the user did not have WebView2 installed.
+4. Added lewd facts to NSFW VisCord content.
+
+~Version 1.3.1.0~
+1. Fixed a bug where the 'Send Message Offline' dialogue allowed blank messages.
+2. Fixed a bug where the 'Delete Message' option under the Outbox would not delete the selected message.
+3. Fixed a bug where VisCord would spam the user if restoring the window and getting a notification.
+4. Tray icon now only requires one click to restore VisCord.
+5. Added optional Alethila tips before WebView2 initialisation.
+6. VisCord will now warn users if WebView2 Runtime is not installed.
+7. Added prompt for users who try running this version on Windows 7 (WebView 2 is no longer updated on Windows 7).
+
+~Version 1.3.0.0~
+1. Added NSFW content filter.
+2. Title bar no longer disappears in offline mode.
+3. About dialogue now follows chosen icon.
+4. JavaScript window no longer shows in taskbar.
+5. Fixed a bug where WebView2 would reset when opening external links.
+6. VisCord now confirms the exit action.
+7. Added ability to send messages to an outbox when offline.
+8. Offline mode now triggers when there's no connection.
+9. Added "Try loading again" link to offline mode.
+
+~Version 1.2.0.0~
+1. Added "VisCord" to title when new messages are detected.
+2. VisCord will now say "Initialising..." in the title bar when starting up.
+3. Fixed a bug where external links would reset WebView2.
+4. Added native title bar overlay to provide back, forward, toolbox and help buttons.
+5. Added offline mode for privacy.
+6. Added ability to choose an icon.
+7. Added ability to add JavaScript to WebView2 at startup.
+
+~Version 1.1.0.0~
+1. Links now open in a default browser.
+2. Non-Discord context menus are now enabled.
+3. Added 'About' dialogue.
+4. Added system tray context menu with various options.
+
+~Version 1.0.0.0~
+1. Initial release.
