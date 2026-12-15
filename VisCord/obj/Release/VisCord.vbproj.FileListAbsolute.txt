@@ -27,3 +27,4 @@ J:\Projects\VisCord\VisCord\obj\Release\VisCord.Recommended.resources
 J:\Projects\VisCord\VisCord\obj\Release\VisCord.vbprojAssemblyReference.cache
 J:\Projects\VisCord\VisCord\obj\Release\VisCord.vbproj.CoreCompileInputs.cache
 J:\Projects\VisCord\VisCord\obj\Release\VisCord.vbproj.CopyComplete
+J:\Projects\VisCord\VisCord\bin\Release\updatelog.vln
