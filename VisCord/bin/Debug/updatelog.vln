@@ -1,5 +1,17 @@
-﻿~Version 1.7.0.0~
-1. 
+﻿~Version 1.7.0.1~
+1. Fixed a bug where VisCord would not restore in front of other apps when clicking a notification.
+
+~Version 1.7.0.0~
+1. Added ability to start VisCord minimised.
+2. Added 'Check for updates' to system tray menu.
+3. Fixed a bug where opening the 'About' dialogue from the system tray would cause it to stick to the top left of the screen.
+4. Fixed a bug where opening the 'Settings' dialogue from the system tray would cause it to stick to the top left of the screen.
+5. Updated WebView2 from 1.0.4370.26 > 1.0.4402.50
+6. New communication notifications are now clickable.
+7. Redesigned 'About' dialogue.
+8. Tips now refresh when enabling or disabling offline mode (forced).
+9. Updated and added to tips.
+10. Fixed a bug where if offline mode (forced) was enabled, it would not show on the title bar.
 
 ~Version 1.6.2.0~
 1. Fixed a bug where the notification badge would disappear when there was more than 1 unread message.

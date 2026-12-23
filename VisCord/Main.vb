@@ -277,6 +277,7 @@ Public Class Main
         If SysTrayIcon.BalloonTipTitle.Contains("Communication") Then
             Me.Show()
             Me.WindowState = FormWindowState.Normal
+            Me.BringToFront()
         End If
     End Sub
 
@@ -505,6 +506,8 @@ Public Class Main
                 ElseIf Me.Text.Contains("feet") Then
                     WebView21.CoreWebView2.GoBack()
                 ElseIf Me.Text.Contains("naughty") Then
+                    WebView21.CoreWebView2.GoBack()
+                ElseIf Me.Text.Contains("murrsuit") Then
                     WebView21.CoreWebView2.GoBack()
                 End If
             Else
