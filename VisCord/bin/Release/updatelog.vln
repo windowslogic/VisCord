@@ -1,4 +1,8 @@
-﻿~Version 1.7.0.0~
+﻿~Version 1.7.0.1~
+1. Fixed a bug where VisCord would not restore in front of other apps when clicking a notification.
+2. Added "murrsuit" to NSFW content block list.
+
+~Version 1.7.0.0~
 1. Added ability to start VisCord minimised.
 2. Added 'Check for updates' to system tray menu.
 3. Fixed a bug where opening the 'About' dialogue from the system tray would cause it to stick to the top left of the screen.
